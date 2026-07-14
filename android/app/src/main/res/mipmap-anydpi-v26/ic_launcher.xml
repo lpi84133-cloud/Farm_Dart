@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon — works under every mask shape (circle, squircle, teardrop…).
+
+  • background  — solid sky-blue matching the corners of ic_launcher_full,
+                  so no "halo" appears when the mask clips the foreground.
+  • foreground  — the full artwork inset by 14 % on every side, keeping the
+                  important content well inside the 72 dp safe zone.
+                  If the art still gets clipped, raise inset to 17–19 %.
+                  If it looks too small, lower to 10–12 %.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launch_bg"/>
+    <foreground>
+        <inset
+            android:drawable="@drawable/ic_launcher_full"
+            android:inset="14%" />
+    </foreground>
+</adaptive-icon>

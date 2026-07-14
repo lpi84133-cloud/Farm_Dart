@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sky-blue taken from the corner pixels of Icon.png.
+         Used as the adaptive-icon background and the Android 12+ splash
+         background so the icon blends seamlessly against any mask shape. -->
+    <color name="launch_bg">#87CEEB</color>
+</resources>
